@@ -1,0 +1,31 @@
+{
+  "name": "medipredict-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MediPredict - AI-based Electronic Health Records and Disease Risk Prediction System (university Software Engineering project, frontend)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-is": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

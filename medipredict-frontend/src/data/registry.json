@@ -1,0 +1,94 @@
+{
+  "_note": "Master patient index for MediPredict. Every person and record is FICTIONAL. Each patient has ONE MediPredict ID (MP-1001…) and a local ID at each hospital; records from both hospitals are linked with these IDs. Hospital names are used for illustration only; there is no real hospital connection.",
+  "hospitals": [
+    {
+      "key": "ASH",
+      "id": "HSP-101",
+      "name": "Al Shifa Hospital",
+      "city": "Islamabad",
+      "connection": "syncing",
+      "lastSync": "Today, 11:45",
+      "sourceFile": "alShifaHospital.json"
+    },
+    {
+      "key": "PIMS",
+      "id": "HSP-102",
+      "name": "Pakistan Institute of Medical Sciences (PIMS)",
+      "city": "Islamabad",
+      "connection": "connected",
+      "lastSync": "Today, 12:10",
+      "sourceFile": "pims.json"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "DR-2001",
+      "name": "Dr. Sara Ahmed",
+      "initials": "SA",
+      "specialty": "Cardiologist",
+      "hospital": "PIMS",
+      "email": "sara.ahmed@medipredict.pk"
+    },
+    {
+      "id": "DR-2002",
+      "name": "Dr. Imran Shah",
+      "initials": "IS",
+      "specialty": "Endocrinologist",
+      "hospital": "ASH",
+      "email": "imran.shah@medipredict.pk"
+    }
+  ],
+  "patients": [
+    {
+      "id": "MP-1001",
+      "name": "Ali Raza",
+      "initials": "AR",
+      "age": 52,
+      "sex": "Male",
+      "bloodGroup": "B+",
+      "heightCm": 175,
+      "weightKg": 87,
+      "smoking": "former",
+      "familyHistoryDiabetes": false,
+      "email": "ali.raza@medipredict.pk",
+      "localIds": {
+        "ASH": "ASH-77310",
+        "PIMS": "PIMS-204518"
+      }
+    },
+    {
+      "id": "MP-1002",
+      "name": "Fatima Noor",
+      "initials": "FN",
+      "age": 45,
+      "sex": "Female",
+      "bloodGroup": "A+",
+      "heightCm": 160,
+      "weightKg": 79.9,
+      "smoking": "never",
+      "familyHistoryDiabetes": true,
+      "email": "fatima.noor@medipredict.pk",
+      "localIds": {
+        "ASH": "ASH-80455",
+        "PIMS": "PIMS-311092"
+      }
+    },
+    {
+      "id": "MP-1003",
+      "name": "Usman Tariq",
+      "initials": "UT",
+      "age": 61,
+      "sex": "Male",
+      "bloodGroup": "O+",
+      "heightCm": 172,
+      "weightKg": 77.2,
+      "smoking": "never",
+      "familyHistoryDiabetes": false,
+      "email": "usman.tariq@medipredict.pk",
+      "localIds": {
+        "ASH": "ASH-69021",
+        "PIMS": "PIMS-118734"
+      }
+    }
+  ]
+}

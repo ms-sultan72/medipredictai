@@ -1,0 +1,35 @@
+{
+  "_note": "DEMO sign-in accounts for the university presentation only. This is not real security: never store real passwords in frontend code.",
+  "accounts": [
+    {
+      "role": "patient",
+      "id": "MP-1001",
+      "name": "Ali Raza",
+      "firstName": "Ali",
+      "initials": "AR",
+      "subtitle": "Patient · MP-1001",
+      "email": "ali.raza@medipredict.pk",
+      "password": "Patient@123"
+    },
+    {
+      "role": "doctor",
+      "id": "DR-2001",
+      "name": "Dr. Sara Ahmed",
+      "firstName": "Dr. Sara Ahmed",
+      "initials": "SA",
+      "subtitle": "Cardiologist · Pakistan Institute of Medical Sciences (PIMS)",
+      "email": "sara.ahmed@medipredict.pk",
+      "password": "Doctor@123"
+    },
+    {
+      "role": "admin",
+      "id": "AD-3001",
+      "name": "Admin User",
+      "firstName": "Admin",
+      "initials": "AU",
+      "subtitle": "System administrator",
+      "email": "admin@medipredict.pk",
+      "password": "Admin@123"
+    }
+  ]
+}

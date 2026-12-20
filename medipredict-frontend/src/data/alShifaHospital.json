@@ -1,0 +1,80 @@
+{
+  "_note": "Simulated export from Al Shifa Hospital. FICTIONAL data in Al Shifa's own format: DD/MM/YYYY dates, short test codes, word flags, patient linked by patient_uid.",
+  "hospital": "Al Shifa Hospital",
+  "hospital_code": "ASH",
+  "exported": "14/12/2026 11:45",
+  "records": [
+    {
+      "record_no": "ASH-R-5521", "patient_uid": "MP-1001", "hospital_mrn": "ASH-77310", "visit_date": "28/11/2026",
+      "consultant": "DR-2002", "diagnosis": "Routine blood panel",
+      "medications": [{ "drug": "No new medicine", "instructions": "Keep diet and exercise plan" }],
+      "investigations": [
+        { "code": "FBS", "result": "106", "unit": "mg/dL", "flag": "borderline" },
+        { "code": "TCHOL", "result": "196", "unit": "mg/dL", "flag": "normal" },
+        { "code": "LDL", "result": "148", "unit": "mg/dL", "flag": "borderline" }
+      ]
+    },
+    {
+      "record_no": "ASH-R-5102", "patient_uid": "MP-1001", "hospital_mrn": "ASH-77310", "visit_date": "20/09/2026",
+      "consultant": "DR-2002", "diagnosis": "Prediabetes counselling",
+      "medications": [{ "drug": "Diet and exercise plan", "instructions": "30-minute walk, 5 days a week" }],
+      "investigations": [
+        { "code": "HBA1C", "result": "6.1", "unit": "%", "flag": "borderline" },
+        { "code": "FBS", "result": "112", "unit": "mg/dL", "flag": "borderline" }
+      ]
+    },
+    {
+      "record_no": "ASH-R-4410", "patient_uid": "MP-1001", "hospital_mrn": "ASH-77310", "visit_date": "11/03/2026",
+      "consultant": "DR-2002", "diagnosis": "Annual check-up",
+      "medications": [{ "drug": "Vitamin D 1000 IU", "instructions": "Once daily" }],
+      "investigations": [
+        { "code": "EGFR", "result": "94", "unit": "mL/min", "flag": "normal" },
+        { "code": "SCR", "result": "0.9", "unit": "mg/dL", "flag": "normal" },
+        { "code": "VITD", "result": "18", "unit": "ng/mL", "flag": "low" }
+      ]
+    },
+    {
+      "record_no": "ASH-R-5498", "patient_uid": "MP-1002", "hospital_mrn": "ASH-80455", "visit_date": "26/11/2026",
+      "consultant": "DR-2002", "diagnosis": "Type 2 diabetes screening",
+      "medications": [{ "drug": "Metformin 500 mg", "instructions": "Twice daily with meals" }],
+      "investigations": [
+        { "code": "HBA1C", "result": "6.8", "unit": "%", "flag": "high" },
+        { "code": "FBS", "result": "132", "unit": "mg/dL", "flag": "high" }
+      ]
+    },
+    {
+      "record_no": "ASH-R-4876", "patient_uid": "MP-1002", "hospital_mrn": "ASH-80455", "visit_date": "22/06/2026",
+      "consultant": "DR-2002", "diagnosis": "Thyroid review",
+      "medications": [{ "drug": "Levothyroxine 50 mcg", "instructions": "Once daily before breakfast" }],
+      "investigations": [{ "code": "TSH", "result": "3.1", "unit": "mIU/L", "flag": "normal" }]
+    },
+    {
+      "record_no": "ASH-R-5087", "patient_uid": "MP-1003", "hospital_mrn": "ASH-69021", "visit_date": "18/09/2026",
+      "consultant": "DR-2002", "diagnosis": "Chest discomfort evaluation",
+      "medications": [{ "drug": "Aspirin 75 mg", "instructions": "Once daily" }],
+      "investigations": [
+        { "code": "ECG", "result": "Normal rhythm", "unit": "", "flag": "normal" },
+        { "code": "TROP", "result": "Not raised", "unit": "", "flag": "normal" },
+        { "code": "LDL", "result": "132", "unit": "mg/dL", "flag": "borderline" }
+      ]
+    },
+    {
+      "record_no": "ASH-R-4232", "patient_uid": "MP-1003", "hospital_mrn": "ASH-69021", "visit_date": "15/01/2026",
+      "consultant": "DR-2002", "diagnosis": "Routine blood panel",
+      "medications": [{ "drug": "No new medicine", "instructions": "Annual review" }],
+      "investigations": [
+        { "code": "FBS", "result": "98", "unit": "mg/dL", "flag": "normal" },
+        { "code": "HBA1C", "result": "5.6", "unit": "%", "flag": "normal" },
+        { "code": "TCHOL", "result": "214", "unit": "mg/dL", "flag": "borderline" }
+      ]
+    }
+  ],
+  "monitoring": [
+    { "patient_uid": "MP-1001", "date": "20/09/2026", "type": "BP", "result": "133/86" },
+    { "patient_uid": "MP-1001", "date": "20/09/2026", "type": "FBS", "result": "112" },
+    { "patient_uid": "MP-1001", "date": "20/09/2026", "type": "TCHOL", "result": "216" },
+    { "patient_uid": "MP-1001", "date": "28/11/2026", "type": "BP", "result": "129/85" },
+    { "patient_uid": "MP-1001", "date": "28/11/2026", "type": "FBS", "result": "106" },
+    { "patient_uid": "MP-1001", "date": "28/11/2026", "type": "TCHOL", "result": "196" }
+  ]
+}

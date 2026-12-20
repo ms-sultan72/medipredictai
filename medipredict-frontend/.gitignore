@@ -1,0 +1,17 @@
+# Dependencies and build output (recreated by npm install / npm run build)
+node_modules/
+dist/
+coverage/
+
+# Local environment files and secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Editors, OS and logs
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

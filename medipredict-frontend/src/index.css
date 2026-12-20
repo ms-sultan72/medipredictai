@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+/* -----------------------------------------------------------------------
+   Design tokens (light theme). Tailwind turns each --color-* into utilities
+   such as bg-page, text-ink, border-mustard. Dark values are set below.
+   Palette: navy #0A1931, dark blue #1A3D63, mid blue #4A7FA7,
+   light blue #B3CFE5, off-white #F6FAFD, mustard accent.
+   ----------------------------------------------------------------------- */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-page: #F6FAFD;
+  --color-card: #FFFFFF;
+  --color-ink: #0A1931;
+  --color-muted: #4F6178;
+  --color-line: #DCE7F1;
+  --color-edge: #EADBB0;
+
+  --color-brand: #1A3D63;
+  --color-brand-hover: #0A1931;
+  --color-on-brand: #FFFFFF;
+  --color-soft: #E6EFF8;
+  --color-navy: #0A1931;
+  --color-sky: #B3CFE5;
+  --color-steel: #4A7FA7;
+
+  --color-mustard: #D4A72C;
+  --color-mustard-bright: #E2B33C;
+  --color-mustard-ink: #8F6A00;
+  --color-mustard-soft: #FBF1D6;
+
+  --color-chart-1: #2A6DAE;
+  --color-chart-2: #B78500;
+
+  --color-ok: #15803D;
+  --color-ok-bg: #DCFCE7;
+  --color-warn: #A3520A;
+  --color-warn-bg: #FEF3C7;
+  --color-bad: #B91C1C;
+  --color-bad-bg: #FEE2E2;
+
+  --shadow-card: 0 1px 2px rgb(10 25 49 / 0.06), 0 10px 28px -14px rgb(10 25 49 / 0.18);
+
+  --animate-beat: beat 1.6s ease-in-out infinite;
+  --animate-trace: trace 2.6s linear infinite;
+  --animate-drift: drift 24s linear infinite;
+  --animate-drift-fast: drift 15s linear infinite reverse;
+  --animate-pop: pop 0.45s ease;
+  --animate-flash: flash 0.7s ease-out;
+  --animate-fadeup: fadeup 0.3s ease;
+
+  @keyframes beat {
+    0%, 48%, 100% { transform: scale(1); }
+    12% { transform: scale(1.12); }
+    36% { transform: scale(1.06); }
+  }
+  @keyframes trace { from { stroke-dashoffset: 1150; } to { stroke-dashoffset: 0; } }
+  @keyframes drift { to { transform: translateX(-50%); } }
+  @keyframes pop { 0% { transform: scale(0.8); } 60% { transform: scale(1.14); } 100% { transform: scale(1); } }
+  @keyframes flash {
+    from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-mustard) 55%, transparent); }
+    to { box-shadow: 0 0 0 10px transparent; }
+  }
+  @keyframes fadeup { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+}
+
+/* Dark theme: same idea at night, following the visitor's system setting. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-page: #07111F;
+    --color-card: #0E1D33;
+    --color-ink: #EAF2F9;
+    --color-muted: #9DB2C7;
+    --color-line: #1F3450;
+    --color-edge: #3A3320;
+    --color-brand: #B3CFE5;
+    --color-brand-hover: #D6E6F3;
+    --color-on-brand: #0A1931;
+    --color-soft: #15304F;
+    --color-mustard: #E2B33C;
+    --color-mustard-ink: #E2B33C;
+    --color-mustard-soft: #2E2610;
+    --color-chart-1: #4D95D6;
+    --color-chart-2: #C29422;
+    --color-ok: #4ADE80;
+    --color-ok-bg: #12301E;
+    --color-warn: #FBBF24;
+    --color-warn-bg: #3A2E0F;
+    --color-bad: #F87171;
+    --color-bad-bg: #3A1717;
+  }
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+    overflow-x: clip;
+  }
+  :where(button, a, input, summary, [tabindex]):focus-visible {
+    outline: 3px solid var(--color-mustard);
+    outline-offset: 2px;
+  }
+  button { cursor: pointer; }
+}
+
+@layer components {
+  /* Responsive table: a normal table on wide screens, stacked cards on phones. */
+  .rtable { @apply w-full border-collapse; }
+  .rtable th {
+    @apply border-b border-line px-5 py-3.5 text-left text-[13px] font-semibold text-muted;
+    background: color-mix(in srgb, var(--color-page) 60%, var(--color-card));
+  }
+  .rtable td { @apply border-b border-line px-5 py-4 align-middle; }
+  .rtable tr:last-child td { border-bottom: 0; }
+  .rtable .end { text-align: right; }
+  @media (max-width: 767px) {
+    .rtable thead { display: none; }
+    .rtable tr { display: grid; padding: 12px 16px; border-bottom: 1px solid var(--color-line); }
+    .rtable tr:last-child { border-bottom: 0; }
+    .rtable td { display: flow-root; border: 0; padding: 4px 0; text-align: left; }
+    .rtable td[data-label] { padding-left: 6.5em; }
+    .rtable td[data-label]::before {
+      content: attr(data-label);
+      float: left;
+      width: 6em;
+      margin-left: -6.5em;
+      color: var(--color-muted);
+      font-size: 13px;
+    }
+    .rtable .end { text-align: left; padding-top: 10px; }
+  }
+
+  .heading-2 { @apply text-xl font-bold leading-snug text-mustard-ink; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,82 @@
+{
+  "_note": "Simulated export from Pakistan Institute of Medical Sciences (PIMS). FICTIONAL data in PIMS's own format: ISO dates, single-letter lab flags (N normal, B borderline, E elevated, H high, L low), patient linked by mediPredictId.",
+  "source": "Pakistan Institute of Medical Sciences (PIMS)",
+  "hospitalCode": "PIMS",
+  "exportedAt": "2026-12-14T12:10:00+05:00",
+  "encounters": [
+    {
+      "encounterId": "PIMS-E-90311", "mediPredictId": "MP-1001", "mrn": "PIMS-204518", "date": "2026-12-02",
+      "attendingPhysician": "DR-2001", "diagnosis": "Hypertension follow-up",
+      "prescriptions": [{ "name": "Amlodipine 5 mg", "dose": "Once daily, continue" }],
+      "labs": [
+        { "test": "Blood pressure", "value": "128/84", "unit": "mmHg", "flag": "E" },
+        { "test": "Heart rate", "value": "74", "unit": "bpm", "flag": "N" },
+        { "test": "ECG", "value": "Normal rhythm", "unit": "", "flag": "N" }
+      ]
+    },
+    {
+      "encounterId": "PIMS-E-88102", "mediPredictId": "MP-1001", "mrn": "PIMS-204518", "date": "2026-08-05",
+      "attendingPhysician": "DR-2001", "diagnosis": "Lipid profile review",
+      "prescriptions": [{ "name": "Atorvastatin 10 mg", "dose": "Once at night" }],
+      "labs": [
+        { "test": "Total cholesterol", "value": "225", "unit": "mg/dL", "flag": "B" },
+        { "test": "LDL cholesterol", "value": "158", "unit": "mg/dL", "flag": "B" },
+        { "test": "HDL cholesterol", "value": "42", "unit": "mg/dL", "flag": "N" }
+      ]
+    },
+    {
+      "encounterId": "PIMS-E-87240", "mediPredictId": "MP-1001", "mrn": "PIMS-204518", "date": "2026-07-02",
+      "attendingPhysician": "DR-2001", "diagnosis": "Hypertension diagnosis",
+      "prescriptions": [
+        { "name": "Amlodipine 5 mg", "dose": "Once daily" },
+        { "name": "Low-salt diet", "dose": "Under 5 g salt a day" }
+      ],
+      "labs": [
+        { "test": "Blood pressure", "value": "138/89", "unit": "mmHg", "flag": "H" },
+        { "test": "Creatinine", "value": "0.9", "unit": "mg/dL", "flag": "N" }
+      ]
+    },
+    {
+      "encounterId": "PIMS-E-89977", "mediPredictId": "MP-1002", "mrn": "PIMS-311092", "date": "2026-10-14",
+      "attendingPhysician": "DR-2001", "diagnosis": "Blood pressure check",
+      "prescriptions": [{ "name": "Lifestyle advice", "dose": "Recheck in 3 months" }],
+      "labs": [
+        { "test": "Blood pressure", "value": "134/86", "unit": "mmHg", "flag": "H" },
+        { "test": "Heart rate", "value": "80", "unit": "bpm", "flag": "N" }
+      ]
+    },
+    {
+      "encounterId": "PIMS-E-84015", "mediPredictId": "MP-1002", "mrn": "PIMS-311092", "date": "2026-02-09",
+      "attendingPhysician": "DR-2001", "diagnosis": "Annual check-up",
+      "prescriptions": [{ "name": "Vitamin B12 1000 mcg", "dose": "Once a week" }],
+      "labs": [
+        { "test": "Total cholesterol", "value": "210", "unit": "mg/dL", "flag": "B" },
+        { "test": "eGFR", "value": "98", "unit": "mL/min", "flag": "N" },
+        { "test": "Creatinine", "value": "0.7", "unit": "mg/dL", "flag": "N" }
+      ]
+    },
+    {
+      "encounterId": "PIMS-E-90254", "mediPredictId": "MP-1003", "mrn": "PIMS-118734", "date": "2026-11-30",
+      "attendingPhysician": "DR-2001", "diagnosis": "Kidney function follow-up",
+      "prescriptions": [{ "name": "Losartan 50 mg", "dose": "Once daily, continue" }],
+      "labs": [
+        { "test": "eGFR", "value": "68", "unit": "mL/min", "flag": "L" },
+        { "test": "Creatinine", "value": "1.2", "unit": "mg/dL", "flag": "B" },
+        { "test": "Blood pressure", "value": "136/84", "unit": "mmHg", "flag": "H" },
+        { "test": "Urine albumin", "value": "28", "unit": "mg/g", "flag": "N" }
+      ]
+    },
+    {
+      "encounterId": "PIMS-E-86533", "mediPredictId": "MP-1003", "mrn": "PIMS-118734", "date": "2026-06-03",
+      "attendingPhysician": "DR-2001", "diagnosis": "Hypertension review",
+      "prescriptions": [{ "name": "Losartan 50 mg", "dose": "Once daily" }],
+      "labs": [{ "test": "Blood pressure", "value": "142/90", "unit": "mmHg", "flag": "H" }]
+    }
+  ],
+  "vitals": [
+    { "mediPredictId": "MP-1001", "date": "2026-07-02", "bloodPressure": "138/89", "fastingGlucose": 118, "totalCholesterol": 232 },
+    { "mediPredictId": "MP-1001", "date": "2026-08-05", "bloodPressure": "136/88", "fastingGlucose": 116, "totalCholesterol": 225 },
+    { "mediPredictId": "MP-1001", "date": "2026-10-14", "bloodPressure": "131/85", "fastingGlucose": 110, "totalCholesterol": 208 },
+    { "mediPredictId": "MP-1001", "date": "2026-12-02", "bloodPressure": "128/84", "fastingGlucose": 105, "totalCholesterol": 194 }
+  ]
+}
